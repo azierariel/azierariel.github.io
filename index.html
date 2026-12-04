@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ariel Aziernicki | Senior Data Engineer &amp; Consultant</title>
-  <meta name="description" content="Ariel Aziernicki builds data pipelines, analytics warehouses, and workflow automation with BigQuery, dbt, Python, and Google Cloud.">
+  <title>Ariel Aziernicki | Data &amp; Platform Engineer</title>
+  <meta name="description" content="Ariel Aziernicki works across data engineering, cloud platforms, DevOps, and backend development.">
   <link rel="icon" href="./dataservices-ico.png" type="image/png">
   <style>
     :root {
@@ -41,7 +41,9 @@
     .button.primary:hover { background: var(--fg); border-color: var(--fg); }
     .section { padding-block: clamp(2.5rem, 6vw, 4.75rem); border-bottom: 1px solid var(--line); }
     .section h2 { margin-bottom: 1.35rem; }
-    .cases, .services { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cases, .services { display: grid; gap: 1rem; }
+    .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .services { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .card { background: var(--panel); border: 1px solid var(--line); border-radius: .6rem; padding: clamp(1rem, 2.5vw, 1.5rem); }
     .card h3 { margin: .6rem 0 .65rem; }
     .card p:not(.case-label), .services p, .contact p { color: var(--muted); }
@@ -65,9 +67,9 @@
   </header>
   <main class="wrap" id="main">
     <section class="hero" aria-labelledby="name">
-      <p class="eyebrow">Senior Data Engineer &amp; Consultant</p>
+      <p class="eyebrow">Data &amp; Platform Engineer</p>
       <h1 id="name">Ariel Aziernicki</h1>
-      <p class="lead">I build data pipelines and analytics warehouses with BigQuery, dbt, and Python. I also help teams cut cloud costs and automate repetitive work.</p>
+      <p class="lead">I lead cloud platform work and build data pipelines, backend services, and deployment workflows. I help teams ship changes with less manual work and keep their systems reliable.</p>
       <div class="actions">
         <a class="button primary" href="#work">See selected work</a>
         <a class="button" href="mailto:aziernicki.ariel@gmail.com">Email me</a>
@@ -77,33 +79,38 @@
       <h2 id="work-title">Selected work</h2>
       <div class="cases">
         <article class="card">
-          <p class="case-label">01 / BigQuery &amp; dbt</p>
-          <h3>Less than 1 GB scanned</h3>
-          <p>Optimized an incremental GA4 model in dbt and BigQuery. A dry run went from around 222 GB scanned to under 1 GB, and sample counts still matched.</p>
+          <p class="case-label">DevOps &amp; CI/CD</p>
+          <h3>Lightdash deployments and PR previews</h3>
+          <p>Migrated dashboards to a new production Lightdash deployment, updated GitHub Actions, and set up workflows to create and remove preview environments when pull requests opened and closed.</p>
         </article>
         <article class="card">
-          <p class="case-label">02 / Cloud Platform</p>
+          <p class="case-label">Cloud Platform</p>
           <h3>Lower orchestration costs</h3>
           <p>Helped my team move ingestion, backups, and transformations from Airflow on Cloud Composer and Kubernetes to Cloud Run and Cloud Scheduler. Monthly orchestration costs fell by over 95%.</p>
         </article>
         <article class="card">
-          <p class="case-label">03 / Salesforce &amp; Gemini</p>
+          <p class="case-label">Backend &amp; Automation</p>
           <h3>Salesforce opportunity automation</h3>
-          <p>Built and deployed a Gemini-powered agent on Cloud Run that turns plain-English requests into Salesforce opportunities. It validates required fields and helps users select the right account and contact.</p>
+          <p>Built and deployed a Gemini-powered backend on Cloud Run that turns plain-English requests into Salesforce opportunities. It validates required fields and helps users select the right account and contact.</p>
+        </article>
+        <article class="card">
+          <p class="case-label">Data Engineering</p>
+          <h3>Less than 1 GB scanned</h3>
+          <p>Optimized an incremental GA4 model in dbt and BigQuery. A dry run went from around 222 GB scanned to under 1 GB, and sample counts still matched.</p>
         </article>
       </div>
     </section>
     <section class="section" id="services" aria-labelledby="services-title">
       <h2 id="services-title">How I can help</h2>
       <div class="services">
-        <article><h3>Data pipelines</h3><p>Connect APIs and databases to your warehouse, backfill history, and automate recurring loads.</p></article>
-        <article><h3>Warehouse modeling</h3><p>Build tested dbt models, fix data quality issues, and reduce unnecessary BigQuery scans.</p></article>
-        <article><h3>Cloud &amp; workflow automation</h3><p>Move jobs to serverless services and automate repetitive workflows where it makes sense.</p></article>
+        <article><h3>Platform &amp; DevOps</h3><p>Set up CI/CD, automate cloud deployments, and improve how teams monitor and run services.</p></article>
+        <article><h3>Backend &amp; integrations</h3><p>Build APIs, connect third-party systems, and automate workflows that are still done by hand.</p></article>
+        <article><h3>Data engineering</h3><p>Build pipelines and tested warehouse models, improve data quality, and reduce unnecessary compute.</p></article>
       </div>
     </section>
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Get in touch</h2>
-      <p>Hiring for a data engineering role or looking for help with a project?</p>
+      <p>Hiring for a platform, DevOps, or data role? Looking for help with a backend or infrastructure project?</p>
       <div class="links">
         <a href="mailto:aziernicki.ariel@gmail.com">aziernicki.ariel@gmail.com</a>
         <a href="https://github.com/azierariel">GitHub</a>
