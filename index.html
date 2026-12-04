@@ -1,117 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ariel Aziernicki | Senior Data Engineer &amp; Consultant</title>
+  <meta name="description" content="Ariel Aziernicki builds data pipelines, analytics warehouses, and workflow automation with BigQuery, dbt, Python, and Google Cloud.">
+  <link rel="icon" href="./dataservices-ico.png" type="image/png">
+  <!-- Existing Google Tag Manager configuration -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-PFT2G5SV');</script>
-    <!-- End Google Tag Manager -->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Data Services</title>
-<link rel="icon" href="./dataservices-ico.png" type="image/png">
-<style>
-    body {
-        font-family: Arial, sans-serif;
-        margin: 0;
-        padding: 0;
-        background-color: #0a192f; /* Dark background for contrast */
-        color: #8892b0; /* Light grey text for general content */
+  })(window,document,'script','dataLayer','GTM-PFT2G5SV');</script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101714; --panel: #17211b; --fg: #f0f3e8; --muted: #bac6bb;
+      --accent: #c9ef9c; --line: #405346;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
-    .container {
-        max-width: 1200px;
-        margin: auto;
-        padding: 20px;
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    a { color: inherit; text-underline-offset: .24em; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+    .skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-160%); background: var(--bg); padding: .5rem 1rem; z-index: 1; }
+    .skip:focus { transform: none; }
+    .top { min-height: 4.5rem; display: flex; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-block: .6rem; }
+    .top a, .button { text-decoration: none; }
+    .top a:hover { text-decoration: underline; }
+    .brand { display: inline-flex; gap: .55rem; align-items: center; font-weight: 720; }
+    .brand::before { content: ""; width: .6rem; height: .6rem; background: var(--accent); border-radius: 2px; }
+    nav, .links, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem; }
+    nav a, .links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    .hero { padding-block: clamp(4rem, 10vw, 8rem) clamp(3rem, 7vw, 5rem); border-bottom: 1px solid var(--line); }
+    .eyebrow, .case-label { font: 650 .82rem/1.5 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2.35rem, 7vw, 5.4rem); line-height: 1.02; letter-spacing: -.055em; margin-block: .6rem 1.2rem; overflow-wrap: anywhere; }
+    h2 { font-size: clamp(1.7rem, 4vw, 2.55rem); letter-spacing: -.035em; line-height: 1.1; }
+    h3 { line-height: 1.25; font-size: 1.26rem; }
+    .lead { max-width: 37rem; color: var(--muted); font-size: clamp(1.05rem, 2.5vw, 1.3rem); }
+    .actions { margin-top: 1.65rem; }
+    .button { display: inline-flex; align-items: center; min-height: 2.75rem; border: 1px solid var(--line); border-radius: .4rem; padding: .55rem .95rem; font-weight: 700; }
+    .button.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+    .button.primary:hover { background: var(--fg); border-color: var(--fg); }
+    .section { padding-block: clamp(2.5rem, 6vw, 4.75rem); border-bottom: 1px solid var(--line); }
+    .section h2 { margin-bottom: 1.35rem; }
+    .cases, .services { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: .6rem; padding: clamp(1rem, 2.5vw, 1.5rem); }
+    .card h3 { margin: .6rem 0 .65rem; }
+    .card p:not(.case-label), .services p, .contact p { color: var(--muted); }
+    .services article { padding-top: .9rem; border-top: 1px solid var(--line); }
+    .services p { margin-top: .4rem; }
+    .contact p { margin-bottom: .85rem; }
+    footer { padding-block: 1.5rem; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 47rem) {
+      .cases, .services { grid-template-columns: 1fr; }
+      nav { column-gap: .85rem; }
     }
-    h1, h2 {
-        color: #ccd6f6; /* Brighter text for headings for better contrast */
-    }
-    h1 {
-        font-size: 2.5rem;
-    }
-    h2 {
-        font-size: 2rem;
-        margin-top: 1.5rem;
-    }
-    p {
-        margin: 1rem 0;
-    }
-    .services {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 20px;
-    }
-    .card {
-        background-color: #112240; /* Slightly lighter background for cards */
-        padding: 20px;
-        border-radius: 10px;
-    }
-    .card h3 {
-        color: #64ffda; /* High-contrast color for card titles */
-    }
-    .contact-info a {
-        color: #64ffda; /* High-contrast color for links */
-        text-decoration: none;
-    }
-    .contact-info a:hover {
-        text-decoration: underline;
-    }
-</style>
+  </style>
 </head>
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PFT2G5SV"
+  <noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-PFT2G5SV"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-<div class="container">
-    <h1>Data Services</h1>
-    <h3>Unlock the potential of your data with comprehensive data solutions.</h3>
-    
-    <div class="services">
-        <div class="card">
-            <h3>Data Warehousing</h3>
-            <p>Centralize structured data from diverse sources into a unified database.</p>
-        </div>
-        <div class="card">
-            <h3>Data Engineering</h3>
-            <p>Design and implement efficient data transformation processes.</p>
-        </div>
-        <div class="card">
-            <h3>Data Modeling</h3>
-            <p>Employ modern data modeling techniques in SQL for seamless integration and automation.</p>
-        </div>
-        <div class="card">
-            <h3>Serverless Applications</h3>
-            <p>Optimize data integration costs with scalable serverless solutions.</p>
-        </div>
-        <div class="card">
-            <h3>Data as a Service</h3>
-            <p>Custom data delivery services tailored to your specifications.</p>
-        </div>
-        <div class="card">
-            <h3>Managed Crawler Systems</h3>
-            <p>Comprehensive management solutions for your crawler systems.</p>
-        </div>
-        <div class="card">
-            <h3>Turn-key Setup</h3>
-            <p>We build your data infrastructure so you can focus on running it.</p>
-        </div>
-        <div class="card">
-            <h3>Data on Demand</h3>
-            <p>Access the data you need, when you need it, without ongoing commitments.</p>
-        </div>
-    </div>
-
-    <div class="contact-section">
-        <h2>Contact Me</h2>
-        <p class="contact-info">Ready to harness the power of your data? Get in touch to see how can help you.</p>
-        <p class="contact-info">        
-            <!-- <a href="https://www.linkedin.com/in/ariel-aziernicki/">Linkedin</a></p> -->
-            <a href="mailto:aziernicki.ariel@gmail.com">Send an Email</a>
-    </div>
-</div>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="./">Data Services</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <p class="eyebrow">Senior Data Engineer &amp; Consultant</p>
+      <h1 id="name">Ariel Aziernicki</h1>
+      <p class="lead">I build data pipelines and analytics warehouses with BigQuery, dbt, and Python. I also help teams cut cloud costs and automate repetitive work.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">See selected work</a>
+        <a class="button" href="mailto:aziernicki.ariel@gmail.com">Email me</a>
+      </div>
+    </section>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <div class="cases">
+        <article class="card">
+          <p class="case-label">01 / BigQuery &amp; dbt</p>
+          <h3>Less than 1 GB scanned</h3>
+          <p>Optimized an incremental GA4 model in dbt and BigQuery. A dry run went from around 222 GB scanned to under 1 GB, and sample counts still matched.</p>
+        </article>
+        <article class="card">
+          <p class="case-label">02 / Cloud Platform</p>
+          <h3>Lower orchestration costs</h3>
+          <p>Helped my team move ingestion, backups, and transformations from Airflow on Cloud Composer and Kubernetes to Cloud Run and Cloud Scheduler. Monthly orchestration costs fell by over 95%.</p>
+        </article>
+        <article class="card">
+          <p class="case-label">03 / Salesforce &amp; Gemini</p>
+          <h3>Salesforce opportunity automation</h3>
+          <p>Built and deployed a Gemini-powered agent on Cloud Run that turns plain-English requests into Salesforce opportunities. It validates required fields and helps users select the right account and contact.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">How I can help</h2>
+      <div class="services">
+        <article><h3>Data pipelines</h3><p>Connect APIs and databases to your warehouse, backfill history, and automate recurring loads.</p></article>
+        <article><h3>Warehouse modeling</h3><p>Build tested dbt models, fix data quality issues, and reduce unnecessary BigQuery scans.</p></article>
+        <article><h3>Cloud &amp; workflow automation</h3><p>Move jobs to serverless services and automate repetitive workflows where it makes sense.</p></article>
+      </div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>Hiring for a data engineering role or looking for help with a project?</p>
+      <div class="links">
+        <a href="mailto:aziernicki.ariel@gmail.com">aziernicki.ariel@gmail.com</a>
+        <a href="https://github.com/azierariel">GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Ariel Aziernicki · Data Services</footer>
 </body>
 </html>
